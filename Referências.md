@@ -1,5 +1,6 @@
 ## Referências 
 * Zootopia 
+* Sonic 
 * Kung fu Panda 
 * Jornada De Herói
 * Cuphead
