@@ -15,4 +15,4 @@ Gaston é um bom vilão e totalmente maldoso igual ao nosso personagem
 * Pica Pau
 Um personagem de animação totalmente lembrado pelos Brasileiros e mundo a fora.
 * 101 Dálmatas 
-
+Cruella de "101 Dálmatas", uma vilã iconica da animação com sua malvadeza e estilo, ela rapta cães para o tráfico de animais, e lucrando encima desses próprios animais
