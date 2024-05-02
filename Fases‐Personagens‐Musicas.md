@@ -6,36 +6,59 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 ## Protagonista/Aliados
 ***
 - Suçu (Protagonista): Sendo o protagonista do jogo, apresenta uma personalidade forte, com saudade de sua casa e querendo cada vez mais chegar a seu lar, podendo passar por qualquer desafio somente para isso. Um personagem que demonstra muita estranheza aonde está, e se mostra também bastante assustada, então, a maioria de suas ações agressivas, são puro reflexo de seus instintos.
-Comportamento: Altruísta, determinado e simpático são as palavras que definem o comportamento de Suçu, dada a missão de salvas seus companheiros de vivência, não pensa nem duas vezes para realizar tal ação, mesmo sendo cabeça quente e não pensar na maior parte do tempo, possui uma grande agilidade que a guiam para o objetivo final.
-Comportamento: Altruísta, gentil e corajoso, não pensa duas vezes antes de agir para ajudar quem é requisito que faça isso, não pode agir com a mente na maioria das vezes, porém, possui uma agilidade e coordenação motora que compensa isso.
+
+**Comportamento:** Altruísta, determinado e simpático são as palavras que definem o comportamento de Suçu, dada a missão de salvas seus companheiros de vivência, não pensa nem duas vezes para realizar tal ação, mesmo sendo cabeça quente e não pensar na maior parte do tempo, possui uma grande agilidade que a guiam para o objetivo final.
+
+***
 
 - Arandu (Velho Sábio): Vô do protagonista, uma onça parda de valores e ética, provem um local seguro e bem administrado no Parque do Juquery, exalando sabedoria de sua aparência e falas, trás para os outros uma sensação boa de se ter, sendo alguém que você queira ao seu lado.
-Comportamento: Em seus diálogos e ação da pra ver que é alguém que nasceu para liderança e consegue ter incrível lábia para convencer os que estão ao seu a redor,  tendo um grande espírito de proteção para cuidar do seu povo.
-Comportamento: Sabedoria é o que Arandu transmite para todos, se mostrando ser um ótimo líder para os animais, sabendo como resolver o problema de todos que recorrem a ele, possuindo um espírito protetor que o faz querer cuidar de todos ao seu redor. 
+
+**Comportamento:** Em seus diálogos e ação da pra ver que é alguém que nasceu para liderança e consegue ter incrível lábia para convencer os que estão ao seu a redor,  tendo um grande espírito de proteção para cuidar do seu povo.
+
+***
 
 - Moisés (Rato/Fase 1): O Moisés é um rato que parece ser bem normal, tendo seu tamanho pequeno, mas algo estranho nele, é estar suando bastante e ofegante, estando preocupado com algo, e com a medida que o Suçu conversa com o Moisés, entende que sua família foi alvo do mesmo homem que o sequestrado, nesse momento da pra entender a preocupação, ele só está bem preocupado com sua família, e quer que nosso protagonista salvem eles.
-Comportamento: Um comportamento de alguém que perdeu tudo, com uma preocupação imensa por sua família, querendo que esse terror acabe logo, o que faz o ter uma aura bem triste que se exala pelo ar por suas frases e ações. 
 
+**Comportamento:** Um comportamento de alguém que perdeu tudo, com uma preocupação imensa por sua família, querendo que esse terror acabe logo, o que faz o ter uma aura bem triste que se exala pelo ar por suas frases e ações. 
+***
 
 - Zeca (Urubu): Zeca tem uma personalidade diferente do que já se viu até agora, acostumado com os humanos ele já não liga mais, e está no cemitério justamente, por ser menos caótico, e ali é onde as pessoas são mais humanas que o resto de suas vidas. Para ajudar o Suçu ele ensina melhor a rota na qual ele pode pegar, por já ter voado por São Paulo quase inteiro.
 
+**Comportamento:** Zeca é alguém que demonstra estar morta por dentro, não só pelo ambiente em que se encontra, mas também, por ter uma aparência de alguém cansada age de maneira ambígua a todo momento, como se nada mais importasse, porém, não vê questão em ajudar Suçu.
+***
+
 - Papudo (Papa-Vento): Sendo um lagarto bem grande e amigável, ele parece sempre estar sorrindo, mesmo que o mundo esteja ruindo ao redor dele, não parece o abalar, sempre estando lá pelos outros, e com Suçu, não seria diferente, o ajudando dando mais instruções, clarificando o caminho de Suçu, e até o oferecendo ajuda.
+
+**Comportamento:** Papudo é um lagarto que é bem comunicativo, possuindo ações que remetam uma pessoa que está sempre tentando suavizar a situação para seus entes queridos e monta um ambiente seguro e confortável para desconhecidos.
+***
 
 - Joãozinho (João de Barro/Fase 4): Quando encontrado Joãozinho, estará em um canto bem triste, sabendo que seu irmão, enraivado com algo, acabou machucando pessoas e sendo machucado, mas não sabia por quem, mas mesmo assim, vendo a situação de Suçu, ele decide ajudar, por mais que suas falas transmite uma vibração bem triste, mostrando que ele perdeu alguém importante.
 
+**Comportamento:** Joãozinho sendo o mais novo não consegue fazer nada além de pedir pela ajuda de Suçu para salvar seu irmão mais velho o que faz com que esteja completamente assustada, tremendo a cada frase por medo de não ter seu irmão novamente.
 ***
 
 ## Inimigos
 - Joãozão (João de Barro/Fase 1): Joãozão, é um joão de barro é um pássaro bem grande e largo, se mostrando ser resistente e forte, porém, não parece ter uma agilidade muito alta, com um semblante de raiva, como se algo estivesse o controlando, não parecendo ser ele mesmo, sem pensar, ataca qualquer coisa que sinta vontade de atacar.
 
+**Comportamento:** Em uma frenesi absoluta, Joãozão só consegue pensar em bater tudo que vê pela frente, não importa quem seja. 
+***
+
 - Rainha dos Ratos (Ratazana e Ratos/Fase 2): Rainha dos Ratos, uma ratazana grande e mutante, que parece ser bem raivosa, com um ar de agressividade e que oprime qualquer que chegue perto dela, ordenando que ratos ataquem por ela, assim fazendo multidões deles.
+
+**Comportamento:** Com uma rainha tomando a posse, mostrando ser uma frenesi mais racional na qual está, controlando ratos que estão devotos a ela. 
+***
 
 - Bico de Ferro (Quero Quero/Fase 3): Bico de Ferro, é um grande Quero Quero, que se infiltra e se esconde em meio ao ar com sua extrema velocidade após a mutação feita no mesmo, sendo assim, com que esteja extremamente raivoso, querendo perfurar qualquer coisa que apareça em sua frente, porém, ao mesmo tempo, ele ainda mantém sua consciência ganhando por alguns momentos. 
 
+**Comportamento:** Quero Quero rápido e letal, agora com uma vontade incontrolável de perfurar tudo que apareça em seu caminho, não se prende a ações complexas, apenas focando em atacar ate furar tudo que puder. 
+***
 - Enxame (Lontras/Fase 4): Sendo um Enxame de Lontras, que destroem tudo que passam, da para se perceber vendo de longe do SESC o quanto está destruído, todos parecem ser apenas um de tão sincronizado estão em sua movimentação e mordidas.
 
-- Rei dos Ratos (Fase 5): Um grande aglomerado de ratos que não foram salvos por Suçus, sido ignorados pela mesma volta em uma grande revolta, sendo mais complexo pela quantidade que possui deles atacando ao mesmo tempo, imparáveis, não terão pena de varrer tudo por sua frente.
+**Comportamento:** Famintas e ferozes, seus dentes afiados cortam e mastigam qualquer coisa que impeça sua movimentação, irracionais e bestiais, são previsíveis, com o único objeto de comer.
+***
+- Rei dos Ratos (Fase 5): Um grande aglomerado de ratos que não foram salvos por Suçu, sido ignorados pela mesma volta em uma grande revolta, sendo mais complexo pela quantidade que possui deles atacando ao mesmo tempo, imparáveis, não terão pena de varrer tudo por sua frente.
 
+**Comportamento:** Diferentemente da Rainha dos Ratos que comandavam ratos menores, agora eles se juntaram para poder acabar com o inimigo único que é a Suçu, com grande força e agilidade podem ser difíceis de se lidar, com comportamento pior que animais irracionais só pensam em matar a Suçu.
 ***
 # Músicas
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cada fase terá uma musica relacionada com o local ou com o tema abordado na fase. Será mostrado qual musica cada fase vai ter e uma explicação do porque.
