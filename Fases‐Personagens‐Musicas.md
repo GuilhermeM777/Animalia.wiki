@@ -6,8 +6,14 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 ## Protagonista/Aliados
 ***
 - Suçu (Protagonista): Sendo o protagonista do jogo, apresenta uma personalidade forte, com saudade de sua casa e querendo cada vez mais chegar a seu lar, podendo passar por qualquer desafio somente para isso. Um personagem que demonstra muita estranheza aonde está, e se mostra também bastante assustada, então, a maioria de suas ações agressivas, são puro reflexo de seus instintos.
+Comportamento: Altruísta, determinado e simpático são as palavras que definem o comportamento de Suçu, dada a missão de salvas seus companheiros de vivência, não pensa nem duas vezes para realizar tal ação, mesmo sendo cabeça quente e não pensar na maior parte do tempo, possui uma grande agilidade que a guiam para o objetivo final.
+
+- Arandu (Velho Sábio): Vô do protagonista, uma onça parda de valores e ética, provem um local seguro e bem administrado no Parque do Juquery, exalando sabedoria de sua aparência e falas, trás para os outros uma sensação boa de se ter, sendo alguém que você queira ao seu lado.
+Comportamento: Em seus diálogos e ação da pra ver que é alguém que nasceu para liderança e consegue ter incrível lábia para convencer os que estão ao seu a redor,  tendo um grande espírito de proteção para cuidar do seu povo.
 
 - Moisés (Rato/Fase 1): O Moisés é um rato que parece ser bem normal, tendo seu tamanho pequeno, mas algo estranho nele, é estar suando bastante e ofegante, estando preocupado com algo, e com a medida que o Suçu conversa com o Moisés, entende que sua família foi alvo do mesmo homem que o sequestrado, nesse momento da pra entender a preocupação, ele só está bem preocupado com sua família, e quer que nosso protagonista salvem eles.
+Comportamento: Um comportamento de alguém que perdeu tudo, com uma preocupação imensa por sua família, querendo que esse terror acabe logo, o que faz o ter uma aura bem triste que se exala pelo ar por suas frases e ações. 
+
 
 - Zeca (Urubu): Zeca tem uma personalidade diferente do que já se viu até agora, acostumado com os humanos ele já não liga mais, e está no cemitério justamente, por ser menos caótico, e ali é onde as pessoas são mais humanas que o resto de suas vidas. Para ajudar o Suçu ele ensina melhor a rota na qual ele pode pegar, por já ter voado por São Paulo quase inteiro.
 
@@ -26,7 +32,7 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 - Enxame (Lontras/Fase 4): Sendo um Enxame de Lontras, que destroem tudo que passam, da para se perceber vendo de longe do SESC o quanto está destruído, todos parecem ser apenas um de tão sincronizado estão em sua movimentação e mordidas.
 
-- Bryan Galvares: Um homem bem alto de personalidade forte, sendo alguém bem conservadora e fechada com suas ideias, acredita que traficar animais e fazer experimentos com eles, podem vir a render muito dinheiro a ele. Não aceitando desaforo para casa e nem perder, sempre vai até o fim com seu plano, mesmo que isso custe até mesmo sua vida, não pode parar por conta do seu orgulho.
+- Rei dos Ratos (Fase 5): Um grande aglomerado de ratos que não foram salvos por Suçus, sido ignorados pela mesma volta em uma grande revolta, sendo mais complexo pela quantidade que possui deles atacando ao mesmo tempo, imparáveis, não terão pena de varrer tudo por sua frente.
 
 ***
 # Músicas
