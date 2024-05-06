@@ -17,6 +17,9 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Comportamento:** Em seus diálogos e ação da pra ver que é alguém que nasceu para liderança e consegue ter incrível lábia para convencer os que estão ao seu a redor,  tendo um grande espírito de proteção para cuidar do seu povo.
 
+**Características Físicas:** Arandu é uma orça-parda ja de tamanha idade, possuindo sua pelagem em marromavermelhado mais claro, porém, aparenta ser bem menor que a Suçu possuindo 1,52 de altura e se apoia em uma bengala para poder se manter de pé, a sua barriga aparenta ser um cinza bem mais claro assim como seus flancos por conta da sua idade, usa uma grande capa de folhas verdes escuras para representar uma pessoa com um crescimento maior além de demonstrar uma calmaria pelo seus tons escuros. Ja para sua cor de pelo, vem a tentar transmitir a mesma coisa que Suçu, trazendo uma visão de alguém que vai garantir segurança aos seus entes queridos a volta.
+
+
 ***
 
 - Moisés (Rato/Fase 1): O Moisés é um rato que parece ser bem normal, tendo seu tamanho pequeno, mas algo estranho nele, é estar suando bastante e ofegante, estando preocupado com algo, e com a medida que o Suçu conversa com o Moisés, entende que sua família foi alvo do mesmo homem que o sequestrado, nesse momento da pra entender a preocupação, ele só está bem preocupado com sua família, e quer que nosso protagonista salvem eles.
