@@ -11,6 +11,15 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Características Físicas:** Uma onça parda que mede por volta de 1,75, possuindo pernas longas e utiliza folhas envolvendo seu corpo, Suçu possui toda sua pelagem da coloração marrom-acinzentada claro, com sua barriga tendo manchas mais claras e os flancos também estendem as manchas na barriga as clareando, assim representando tanto sua éspecie, quanto por sua cor marrom que possa vir a transmitir a segurança e os traços da natureza a sua volta além de uma sensação de resistência. Já as folhas enroladas no seu corpo que representam munhequeiras e tornozeleiras,  mostrando seu lado atlético, completemento suas roupas tem um cachecol vermelho, que vem a representar a energia e força de Suçu, de ir atrás de desafios para ultrapassá-los. 
 
+**Guia de Cor:** 
+![image](https://github.com/GuilhermeM777/Animalia/assets/127865701/6af1489f-54b6-44f5-9573-48b94148d969)
+
+Cor primária Suçu: #483125
+Cor barriga Suçu: #787876
+Cor flanco suçu: #c0bbb6
+Folhas no corpo: #5e9c27
+Cachecol da suçu: #f10328
+
 ***
 
 - Arandu (Velho Sábio): Vô do protagonista, uma onça parda de valores e ética, provem um local seguro e bem administrado no Parque do Juquery, exalando sabedoria de sua aparência e falas, trás para os outros uma sensação boa de se ter, sendo alguém que você queira ao seu lado.
