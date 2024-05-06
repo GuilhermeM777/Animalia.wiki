@@ -1,0 +1,3 @@
+# Início
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quando iniciar o jogo, vai começar com uma tela de inicio, com o titulo do jogo e somente o botão:"Iniciar". Quando pressionado, irá começar  uma cutscene demonstrando Suçu tranquila na sua casa (Parque Juquery), até que ela recebe a noticia de Arandu que chama todo mundo da floresta e anuncia que há alguém contaminando os rios e infectando os animais de todo São Paulo, os transformando em criaturas terríveis. Todos ficam chocados, Arandu diz que precisa da ajuda de alguem corajoso e forte, e nesse momento Suçu se disponibiliza a ajudar e parte em direção a bexiga em busca de entender o que está acontecendo e salvar seus amigos.
+ 
