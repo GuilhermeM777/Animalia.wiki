@@ -15,9 +15,13 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 ![image](https://github.com/GuilhermeM777/Animalia/assets/127865701/6af1489f-54b6-44f5-9573-48b94148d969)
 
 Cor primária Suçu: #483125
+
 Cor barriga Suçu: #787876
+
 Cor flanco suçu: #c0bbb6
+
 Folhas no corpo: #5e9c27
+
 Cachecol da suçu: #f10328
 
 ***
