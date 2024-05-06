@@ -9,6 +9,8 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Comportamento:** Altruísta, determinado e simpático são as palavras que definem o comportamento de Suçu, dada a missão de salvas seus companheiros de vivência, não pensa nem duas vezes para realizar tal ação, mesmo sendo cabeça quente e não pensar na maior parte do tempo, possui uma grande agilidade que a guiam para o objetivo final.
 
+**Características Físicas:** Uma onça parda que mede por volta de 1,75, possuindo pernas longas e utiliza folhas envolvendo seu corpo, Suçu possui toda sua pelagem da coloração marrom-acinzentada claro, com sua barriga tendo manchas mais claras e os flancos também estendem as manchas na barriga as clareando, assim representando tanto sua éspecie, quanto por sua cor marrom que possa vir a transmitir a segurança e os traços da natureza a sua volta. Já as folhas enroladas no seu corpo que representam munhequeiras e tornozeleiras,  mostrando seu lado atlético, completemento suas roupas tem um cachecol vermelho, que vem a representar a energia e força de Suçu, de ir atrás de desafios para ultrapassá-los. 
+
 ***
 
 - Arandu (Velho Sábio): Vô do protagonista, uma onça parda de valores e ética, provem um local seguro e bem administrado no Parque do Juquery, exalando sabedoria de sua aparência e falas, trás para os outros uma sensação boa de se ter, sendo alguém que você queira ao seu lado.
