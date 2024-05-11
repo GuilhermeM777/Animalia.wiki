@@ -111,6 +111,9 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 - Bico de Ferro (Quero Quero/Fase 3): Bico de Ferro, é um grande Quero Quero, que se infiltra e se esconde em meio ao ar com sua extrema velocidade após a mutação feita no mesmo, sendo assim, com que esteja extremamente raivoso, querendo perfurar qualquer coisa que apareça em sua frente, porém, ao mesmo tempo, ele ainda mantém sua consciência ganhando por alguns momentos. 
 
 **Comportamento:** Quero Quero rápido e letal, agora com uma vontade incontrolável de perfurar tudo que apareça em seu caminho, não se prende a ações complexas, apenas focando em atacar ate furar tudo que puder. 
+
+**Características Físicas:** Bico de Ferro é um quero quero ágil e contendo velocidade anormal, seu bico se destaca do resto de todos os outros quero-quero, sendo seu bico tendo uma cor mais metalica, e suas asas parecem ser maiores, porém o resto de seu corpo não se difere muito dos outros, tendo a cara em um castanho claro com manchas pretas no mesmo, o resto do corpo menos a barriga que é totalmente preta tem a mesma coloração de castanho claro.
+
 ***
 - Enxame (Lontras/Fase 4): Sendo um Enxame de Lontras, que destroem tudo que passam, da para se perceber vendo de longe do SESC o quanto está destruído, todos parecem ser apenas um de tão sincronizado estão em sua movimentação e mordidas.
 
