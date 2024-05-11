@@ -38,6 +38,9 @@ Cachecol da suçu: #f10328
 - Moisés (Rato/Fase 1): O Moisés é um rato que parece ser bem normal, tendo seu tamanho pequeno, mas algo estranho nele, é estar suando bastante e ofegante, estando preocupado com algo, e com a medida que o Suçu conversa com o Moisés, entende que sua família foi alvo do mesmo homem que o sequestrado, nesse momento da pra entender a preocupação, ele só está bem preocupado com sua família, e quer que nosso protagonista salvem eles.
 
 **Comportamento:** Um comportamento de alguém que perdeu tudo, com uma preocupação imensa por sua família, querendo que esse terror acabe logo, o que faz o ter uma aura bem triste que se exala pelo ar por suas frases e ações. 
+
+**Características Físicas:** Possuindo uma pelagem branca mais escura por conta da sujeira, anda em duas patas, utilizando apenas um chapéu muito pequeno que provavelmente era de algum brinquedo que achou na rua com uma tonalidade bem destoante do resto, parecendo ser de algum soldado ou coisa assim, sendo um verde bem escuro com manchas de verde mais clara.
+
 ***
 
 - Zeca (Urubu): Zeca tem uma personalidade diferente do que já se viu até agora, acostumado com os humanos ele já não liga mais, e está no cemitério justamente, por ser menos caótico, e ali é onde as pessoas são mais humanas que o resto de suas vidas. Para ajudar o Suçu ele ensina melhor a rota na qual ele pode pegar, por já ter voado por São Paulo quase inteiro.
