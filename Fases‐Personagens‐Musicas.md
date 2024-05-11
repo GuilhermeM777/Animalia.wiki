@@ -14,15 +14,16 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 **Guia de Cor:** 
 ![image](https://github.com/GuilhermeM777/Animalia/assets/127865701/6af1489f-54b6-44f5-9573-48b94148d969)
 
-Cor primária Suçu: #483125
+**Cores:**
+- Cor primária Suçu: #483125
 
-Cor barriga Suçu: #787876
+- Cor barriga Suçu: #787876
 
-Cor flanco suçu: #c0bbb6
+- Cor flanco suçu: #c0bbb6
 
-Folhas no corpo: #5e9c27
+- Folhas no corpo: #5e9c27
 
-Cachecol da suçu: #f10328
+- Cachecol da suçu: #f10328
 
 ***
 
@@ -30,8 +31,16 @@ Cachecol da suçu: #f10328
 
 **Comportamento:** Em seus diálogos e ação da pra ver que é alguém que nasceu para liderança e consegue ter incrível lábia para convencer os que estão ao seu a redor,  tendo um grande espírito de proteção para cuidar do seu povo.
 
-**Características Físicas:** Arandu é uma orça-parda ja de tamanha idade, possuindo sua pelagem em marromavermelhado mais claro, porém, aparenta ser bem menor que a Suçu possuindo 1,52 de altura e se apoia em uma bengala para poder se manter de pé, a sua barriga aparenta ser um cinza bem mais claro assim como seus flancos por conta da sua idade, usa uma grande capa de folhas verdes escuras para representar uma pessoa com um crescimento maior além de demonstrar uma calmaria pelo seus tons escuros. Ja para sua cor de pelo, vem a tentar transmitir a mesma coisa que Suçu, trazendo uma visão de alguém que vai garantir segurança aos seus entes queridos a volta.
+**Características Físicas:** Arandu é uma orça-parda já de tamanha idade, possuindo sua pelagem em marrom avermelhado mais claro, porém, aparenta ser bem menor que a Suçu possuindo 1,52 de altura e se apoia em uma bengala para poder se manter de pé, a sua barriga aparenta ser um cinza bem mais claro assim como seus flancos por conta da sua idade, usa uma grande capa de folhas verdes escuras para representar uma pessoa com um crescimento maior além de demonstrar uma calmaria pelo seus tons escuros. Já para sua cor de pelo, vem a tentar transmitir a mesma coisa que Suçu, trazendo uma visão de alguém que vai garantir segurança aos seus entes queridos a volta.
 
+**Cores**
+- Cor Primaria: #ffd9b5 (RGB: rgba (255, 217, 181, 255))
+
+- Cor Barriga: #d1cbad (RGB: rgba(209, 203, 173, 255))
+
+- Cor Flanco: #957655 (RGB: rgba(149, 118, 85, 255))
+
+- Capa de Folhas: #3e5c0c (RGB: rgba(62, 92, 12, 255))
 
 ***
 
@@ -41,16 +50,43 @@ Cachecol da suçu: #f10328
 
 **Características Físicas:** Possuindo uma pelagem branca mais escura por conta da sujeira, anda em duas patas, utilizando apenas um chapéu muito pequeno que provavelmente era de algum brinquedo que achou na rua com uma tonalidade bem destoante do resto, parecendo ser de algum soldado ou coisa assim, sendo um verde bem escuro com manchas de verde mais clara.
 
+**Cores:**
+- Pelagem: #dce3dc
+- Rabo: #a38896 (RED = 155, GREEN = 134, BLUE = 139)
+- Pata e Focinho: #a38e99 (RED = 163, GREEN = 142, BLUE = 153)
+
 ***
 
 - Zeca (Urubu): Zeca tem uma personalidade diferente do que já se viu até agora, acostumado com os humanos ele já não liga mais, e está no cemitério justamente, por ser menos caótico, e ali é onde as pessoas são mais humanas que o resto de suas vidas. Para ajudar o Suçu ele ensina melhor a rota na qual ele pode pegar, por já ter voado por São Paulo quase inteiro.
 
 **Comportamento:** Zeca é alguém que demonstra estar morta por dentro, não só pelo ambiente em que se encontra, mas também, por ter uma aparência de alguém cansada age de maneira ambígua a todo momento, como se nada mais importasse, porém, não vê questão em ajudar Suçu.
+
+**Característica Física:** Com suas cores escuras vem a trazer um ar de algo bem relacionado a morte, e o destaque para o laranja amarelado seria mais por conta de ser urubu, mas pode vir a trazer a sensação de ambiguidade para o Zeca, que é complementada pelos tons de laranja, vindo com o equilíbrio e deixando agradável para os olhos.
+
+**Cores:**
+- Cabeça: #a69b94 (RGB: rgba(166, 155, 148, 225))
+- Corpo: #3a3b43 (RBG: rgba(58, 59, 67, 255))
+- Pata: #c68e5c (RGB: rgba(198, 142, 92, 255))
+
 ***
 
 - Papudo (Papa-Vento): Sendo um lagarto bem grande e amigável, ele parece sempre estar sorrindo, mesmo que o mundo esteja ruindo ao redor dele, não parece o abalar, sempre estando lá pelos outros, e com Suçu, não seria diferente, o ajudando dando mais instruções, clarificando o caminho de Suçu, e até o oferecendo ajuda.
 
 **Comportamento:** Papudo é um lagarto que é bem comunicativo, possuindo ações que remetam uma pessoa que está sempre tentando suavizar a situação para seus entes queridos e monta um ambiente seguro e confortável para desconhecidos.
+
+**Características Físicas:** Papudo é um papa-vento cinza o que o faz ser de uma cor mais acinzentada com manchas cinzas espalhadas pelo corpo, ele tem uma peculiaridade por usar luvas em todas as suas patas que tem uma coloração azulada, que puxa a atenção de quem vai falar com ele pela estranheza que é ele ter aquela luva que parece ser de pegar coisa no forno. Fazendo assim uma mistura que fica cômica, pelas cores mais mortas que tem em seu corpo, ser interrompido por uma luva com um azul mais claro.
+
+**Cores:**
+- Cor Cabeça: #d3bc9c (RGB: rgba(211, 188, 156, 255))
+
+- Cor Corpo: #e4e1da (RGB: rgba(228, 225, 218, 255))
+
+- Manchas: #7a7675 (RGB: rgba(122, 118, 117, 255))
+
+- Rabo: #947d5b (RGB: rgba(148, 125, 91, 255))
+
+- Luva: #2046c3 (RGB: rgba(32, 70, 195, 255))
+
 ***
 
 - Joãozinho (João de Barro/Fase 4): Quando encontrado Joãozinho, estará em um canto bem triste, sabendo que seu irmão, enraivado com algo, acabou machucando pessoas e sendo machucado, mas não sabia por quem, mas mesmo assim, vendo a situação de Suçu, ele decide ajudar, por mais que suas falas transmite uma vibração bem triste, mostrando que ele perdeu alguém importante.
