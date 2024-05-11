@@ -101,7 +101,7 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Comportamento:** Em uma frenesi absoluta, Joãozão só consegue pensar em bater tudo que vê pela frente, não importa quem seja.
 
- **Características Físicas:** Joãozão é um joão de barro bem grande e largo, morstrando ser bastante forte e resistente o que faz com que seus pelos tenham mais destaque por seu tamanho possuindo a cor marrom escura na parte das costas, braços e cabeça, enquanto sua barriga tem uma coloração bem mais clara, e suas pernas são mais grossas do que do resto de sua espécie por ter que suportar seu peso, na qual é mais escuro, e o ninho atrás dele possui rachaduras mas predominantemente é um marrom bem claro, que pode simbolizar
+ **Características Físicas:** Joãozão é um joão de barro bem grande e largo, morstrando ser bastante forte e resistente o que faz com que seus pelos tenham mais destaque por seu tamanho possuindo a cor marrom escura na parte das costas, braços e cabeça, enquanto sua barriga tem uma coloração bem mais clara, e suas pernas são mais grossas do que do resto de sua espécie por ter que suportar seu peso, na qual é mais escuro, e o ninho atrás dele possui rachaduras mas predominantemente é um marrom bem claro, que pode simbolizar a segurança que Joãozão passava para seu irmão mais novo antes de se tornar em um monstro.
 ***
 - Rainha dos Ratos (Ratazana e Ratos/Fase 2): Rainha dos Ratos, uma ratazana grande e mutante, que parece ser bem raivosa, com um ar de agressividade e que oprime qualquer que chegue perto dela, ordenando que ratos ataquem por ela, assim fazendo multidões deles.
 
