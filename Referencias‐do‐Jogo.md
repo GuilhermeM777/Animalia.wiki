@@ -1,4 +1,6 @@
 ## Referências 
+* The Binding of Isaac
+Usado como inspiração em sua arte pixel art, para nós auxiliar no design, utilizando esse estilo mais simples, porém ainda cativante.
 * Zootopia 
 Zootopia um filme animaçãoque aborda a July uma coelha que tem sonho de se tornar polícial, mas quando Nick, uma raposa,  decide dificultar sua vida e enbarcar em uma grande aventura.
 * Sonic 
