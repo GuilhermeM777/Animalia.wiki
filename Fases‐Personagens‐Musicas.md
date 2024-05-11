@@ -97,11 +97,12 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 ***
 
 ## Inimigos
-- Joãozão (João de Barro/Fase 1): Joãozão, é um joão de barro é um pássaro bem grande e largo, se mostrando ser resistente e forte, porém, não parece ter uma agilidade muito alta, com um semblante de raiva, como se algo estivesse o controlando, não parecendo ser ele mesmo, sem pensar, ataca qualquer coisa que sinta vontade de atacar.
+- Joãozão (João de Barro/Fase 1): Joãozão, é um joão de barro é um pássaro bem grande e largo, se mostrando ser resistente e forte, porém, não parece ter uma agilidade muito alta, com um semblante de raiva, como se algo estivesse o controlando, não parecendo ser ele mesmo, sem pensar, ataca qualquer coisa que sinta vontade de atacar. Atrás de Joãozão tem uma grande oca de barro que parece ser um abrigo onde ele pega os barros para atirar contra suçu.
 
-**Comportamento:** Em uma frenesi absoluta, Joãozão só consegue pensar em bater tudo que vê pela frente, não importa quem seja. 
+**Comportamento:** Em uma frenesi absoluta, Joãozão só consegue pensar em bater tudo que vê pela frente, não importa quem seja.
+
+ **Características Físicas:** Joãozão é um joão de barro bem grande e largo, morstrando ser bastante forte e resistente o que faz com que seus pelos tenham mais destaque por seu tamanho possuindo a cor marrom escura na parte das costas, braços e cabeça, enquanto sua barriga tem uma coloração bem mais clara, e suas pernas são mais grossas do que do resto de sua espécie por ter que suportar seu peso, na qual é mais escuro, e o ninho atrás dele possui rachaduras mas predominantemente é um marrom bem claro, que pode simbolizar
 ***
-
 - Rainha dos Ratos (Ratazana e Ratos/Fase 2): Rainha dos Ratos, uma ratazana grande e mutante, que parece ser bem raivosa, com um ar de agressividade e que oprime qualquer que chegue perto dela, ordenando que ratos ataquem por ela, assim fazendo multidões deles.
 
 **Comportamento:** Com uma rainha tomando a posse, mostrando ser uma frenesi mais racional na qual está, controlando ratos que estão devotos a ela. 
