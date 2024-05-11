@@ -92,6 +92,8 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 - Joãozinho (João de Barro/Fase 4): Quando encontrado Joãozinho, estará em um canto bem triste, sabendo que seu irmão, enraivado com algo, acabou machucando pessoas e sendo machucado, mas não sabia por quem, mas mesmo assim, vendo a situação de Suçu, ele decide ajudar, por mais que suas falas transmite uma vibração bem triste, mostrando que ele perdeu alguém importante.
 
 **Comportamento:** Joãozinho sendo o mais novo não consegue fazer nada além de pedir pela ajuda de Suçu para salvar seu irmão mais velho o que faz com que esteja completamente assustada, tremendo a cada frase por medo de não ter seu irmão novamente.
+
+**Características Físicas:** Joãozão é um joão de barro bem grande e largo, morstrando ser bastante forte e resistente o que faz com que seus pelos tenham mais destaque por seu tamanho possuindo a cor
 ***
 
 ## Inimigos
