@@ -93,7 +93,7 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Comportamento:** Joãozinho sendo o mais novo não consegue fazer nada além de pedir pela ajuda de Suçu para salvar seu irmão mais velho o que faz com que esteja completamente assustada, tremendo a cada frase por medo de não ter seu irmão novamente.
 
-**Características Físicas:** Joãozão é um joão de barro bem grande e largo, morstrando ser bastante forte e resistente o que faz com que seus pelos tenham mais destaque por seu tamanho possuindo a cor
+**Características Físicas:** 
 ***
 
 ## Inimigos
