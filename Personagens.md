@@ -103,9 +103,29 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
  **Características Físicas:** Joãozão é um joão de barro bem grande e largo, morstrando ser bastante forte e resistente o que faz com que seus pelos tenham mais destaque por seu tamanho possuindo a cor marrom escura na parte das costas, braços e cabeça, enquanto sua barriga tem uma coloração bem mais clara, e suas pernas são mais grossas do que do resto de sua espécie por ter que suportar seu peso, na qual é mais escuro, e o ninho atrás dele possui rachaduras mas predominantemente é um marrom bem claro, que pode simbolizar a segurança que Joãozão passava para seu irmão mais novo antes de se tornar em um monstro.
 ***
-- Rainha dos Ratos (Ratazana e Ratos/Fase 2): Rainha dos Ratos, uma ratazana grande e mutante, que parece ser bem raivosa, com um ar de agressividade e que oprime qualquer que chegue perto dela, ordenando que ratos ataquem por ela, assim fazendo multidões deles.
+### O cemitério
+- Rainha dos Ratos (Ratazana e Ratos/Fase 2): Rainha dos Ratos, uma ratazana grande e mutante, que parece ser bem raivosa, com um ar de agressividade e que oprime qualquer que chegue perto dela, ordenando que ratos ataquem por ela, assim fazendo multidões deles.<br>
+![Rainha dos ratos Concept](https://github.com/GuilhermeM777/Animalia/assets/127852225/7cc64846-bc10-4e78-8712-18c139813de1)
+
+
+**Características físicas:** 
 
 **Comportamento:** Com uma rainha tomando a posse, mostrando ser uma frenesi mais racional na qual está, controlando ratos que estão devotos a ela. 
+
+- Ratos: Um pequeno rato mutante, cujo o único objetivo e seguir as ordens de sua rainha.<br>
+![Ratinho concepct](https://github.com/GuilhermeM777/Animalia/assets/127852225/81128ce2-a76d-4c38-9698-e86f2fe2f46c)<br>
+**Características Físicas:**
+
+
+**Comportamento:**
+
+- Enxame de ratos: Um grande aglomerado de ratos que buscam ajudar em tudo que puder a rainha. Além de quererem unicamente destruir os alvos em seu caminho.
+![Enxame de ratos concept](https://github.com/GuilhermeM777/Animalia/assets/127852225/041124ba-598a-49e2-84e2-87db93d0653f)
+
+
+**Características físicas:**
+**Comportamento:**
+
 ***
 
 - Bico de Ferro (Quero Quero/Fase 3): Bico de Ferro, é um grande Quero Quero, que se infiltra e se esconde em meio ao ar com sua extrema velocidade após a mutação feita no mesmo, sendo assim, com que esteja extremamente raivoso, querendo perfurar qualquer coisa que apareça em sua frente, porém, ao mesmo tempo, ele ainda mantém sua consciência ganhando por alguns momentos. 
