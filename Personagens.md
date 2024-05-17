@@ -11,19 +11,9 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Características Físicas:** Uma onça parda que mede por volta de 1,75, possuindo pernas longas e utiliza folhas envolvendo seu corpo, Suçu possui toda sua pelagem da coloração marrom-acinzentada claro, com sua barriga tendo manchas mais claras e os flancos também estendem as manchas na barriga as clareando, assim representando tanto sua éspecie, quanto por sua cor marrom que possa vir a transmitir a segurança e os traços da natureza a sua volta além de uma sensação de resistência. Já as folhas enroladas no seu corpo que representam munhequeiras e tornozeleiras,  mostrando seu lado atlético, completemento suas roupas tem um cachecol vermelho, que vem a representar a energia e força de Suçu, de ir atrás de desafios para ultrapassá-los. 
 
-**Guia de Cor:** 
-![image](https://github.com/GuilhermeM777/Animalia/assets/127865701/6af1489f-54b6-44f5-9573-48b94148d969)
+**Personagem**
 
-**Cores:**
-- Cor primária Suçu: #483125
-
-- Cor barriga Suçu: #787876
-
-- Cor flanco suçu: #c0bbb6
-
-- Folhas no corpo: #5e9c27
-
-- Cachecol da suçu: #f10328
+![Suçu (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/f89e916f-1acc-4baf-a570-ef5e06f0d6d9)
 
 ***
 
@@ -50,10 +40,10 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Características Físicas:** Possuindo uma pelagem branca mais escura por conta da sujeira, anda em duas patas, utilizando apenas um chapéu muito pequeno que provavelmente era de algum brinquedo que achou na rua com uma tonalidade bem destoante do resto, parecendo ser de algum soldado ou coisa assim, sendo um verde bem escuro com manchas de verde mais clara.
 
-**Cores:**
-- Pelagem: #dce3dc
-- Rabo: #a38896 (RED = 155, GREEN = 134, BLUE = 139)
-- Pata e Focinho: #a38e99 (RED = 163, GREEN = 142, BLUE = 153)
+**Personagem**
+
+![Moises (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/fdbf18cc-c723-4d11-858b-069162e97ddb)
+
 
 ***
 
@@ -76,16 +66,9 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Características Físicas:** Papudo é um papa-vento cinza o que o faz ser de uma cor mais acinzentada com manchas cinzas espalhadas pelo corpo, ele tem uma peculiaridade por usar luvas em todas as suas patas que tem uma coloração azulada, que puxa a atenção de quem vai falar com ele pela estranheza que é ele ter aquela luva que parece ser de pegar coisa no forno. Fazendo assim uma mistura que fica cômica, pelas cores mais mortas que tem em seu corpo, ser interrompido por uma luva com um azul mais claro.
 
-**Cores:**
-- Cor Cabeça: #d3bc9c (RGB: rgba(211, 188, 156, 255))
+**Personagem**
 
-- Cor Corpo: #e4e1da (RGB: rgba(228, 225, 218, 255))
-
-- Manchas: #7a7675 (RGB: rgba(122, 118, 117, 255))
-
-- Rabo: #947d5b (RGB: rgba(148, 125, 91, 255))
-
-- Luva: #2046c3 (RGB: rgba(32, 70, 195, 255))
+![Papudo (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/7fdba702-6633-48ad-908e-f3ce03a67aea)
 
 ***
 
@@ -102,6 +85,11 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 **Comportamento:** Em uma frenesi absoluta, Joãozão só consegue pensar em bater tudo que vê pela frente, não importa quem seja.
 
  **Características Físicas:** Joãozão é um joão de barro bem grande e largo, morstrando ser bastante forte e resistente o que faz com que seus pelos tenham mais destaque por seu tamanho possuindo a cor marrom escura na parte das costas, braços e cabeça, enquanto sua barriga tem uma coloração bem mais clara, e suas pernas são mais grossas do que do resto de sua espécie por ter que suportar seu peso, na qual é mais escuro, e o ninho atrás dele possui rachaduras mas predominantemente é um marrom bem claro, que pode simbolizar a segurança que Joãozão passava para seu irmão mais novo antes de se tornar em um monstro.
+
+**Personagem**
+
+![Joãozão (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/8fac7265-f08c-4df6-a9b6-87966f536790)
+
 ***
 ### O cemitério
 - Rainha dos Ratos (Ratazana e Ratos/Fase 2): Rainha dos Ratos, uma ratazana grande e mutante, que parece ser bem raivosa, com um ar de agressividade e que oprime qualquer que chegue perto dela, ordenando que ratos ataquem por ela, assim fazendo multidões deles.<br>
