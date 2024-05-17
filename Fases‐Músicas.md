@@ -1,7 +1,23 @@
 # Músicas
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cada fase terá uma musica relacionada com o local ou com o tema abordado na fase. Será mostrado qual musica cada fase vai ter e uma explicação do porque.
 ## Fase 1:Bexiga
+![Bixiga Fase 1 (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/433ee887-9e3e-42cb-8423-217ef37d9473)
+
+***
+
+A escolha visual artística, foi baseada em fotos que vi do bairro do bixiga, tanto para as casas, tanto para as cores, o céu ensolarado vem a remeter a agitação que é nessa bairro, com toda a escolha artística voltada a consegui trazer a lembrança desse local. Sendo esse primeiro local a Etapa 1 da fase o protagonista terá que passar pelo telhados das construções, usando os fios como base, feito uma plataforma para chegar ao outro lado.
+
+***
+
+![Bixiga Etapa 2  (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/a822c5c2-c1ec-4abd-8630-dc896ba33feb)
+
+Mantendo a mesma escolha na Etapa 1, mas agora com o objetivo diferente, ao fundo uma escada bem famosa no bairro do bixiga, aonde o desafio principal de se enfrentar Joãozão se encontra. Deixando de lado desafios mundanos como o de atravessar obstáculos, começa uma intensa luta para ajuda Joãozão.
+
+# Canção
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A canção escolhida aqui foi **Tiro ao Alvaro** criado por Adoniran Barbosa, alguém bem artístico nascido em Valinhos São Paulo, e fez obras famosas como "Trem das Onze". Além da ligação com o local que ele tem (Por ter nascido lá), a canção cita tiro ao alvo, um aspecto inserido nessa primeira fase, onde o João de Barro arremessa barro no alvo (Suçu) com o objetivo de derrubá-la.
+
+***
+
 ## Fase 2:Cemitério da Consolação
 ### Conceito inicial do mapa<br>
 ![Cemiterio consolação PT I](https://github.com/GuilhermeM777/Animalia/assets/127852225/41a5759f-49d3-4120-886e-825f50e061d2)
