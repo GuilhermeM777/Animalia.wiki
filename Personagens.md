@@ -93,26 +93,32 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 ***
 ### O cemitério
 - Rainha dos Ratos (Ratazana e Ratos/Fase 2): Rainha dos Ratos, uma ratazana grande e mutante, que parece ser bem raivosa, com um ar de agressividade e que oprime qualquer que chegue perto dela, ordenando que ratos ataquem por ela, assim fazendo multidões deles.<br>
-![Rainha dos ratos Concept](https://github.com/GuilhermeM777/Animalia/assets/127852225/7cc64846-bc10-4e78-8712-18c139813de1)
 
+**Personagem**<br>
 
-**Características físicas:** 
+![Rainha dos ratos Concept](https://github.com/GuilhermeM777/Animalia/assets/127852225/7cc64846-bc10-4e78-8712-18c139813de1)<br>
 
-**Comportamento:** Com uma rainha tomando a posse, mostrando ser uma frenesi mais racional na qual está, controlando ratos que estão devotos a ela. 
+**Características físicas:** Uma grande ratazana, tendo o triplo do tamanho de uma ratazana normal. Ela tem grandes olhos vermelhos que exibem sua raiva e arrogância (Vermelho e a cor padrão para raiva), e a cor roxo escuro esta estampado em sua pele, e nas manchas da mutação no seu estômago, afinal de contas a cor roxa e a cor da nobreza e da mutação, e ela e uma rainha. Ela tem um olho extra embaixo do seu pescoço que possuem diversas veias vermelhas. Ela tem duas patas dianteiras, que são de uma cor de tom marrom (representando sujeira) e seus pés que ela usa para andar tem duas grandes garras afiadas. A sua coroa e uma coroa feita de terra, já que ratazanas são animais que naturalmente vivem em locais precários, não tendo condições para uma coroa de verdade.
+
+**Comportamento:** Com uma rainha tomando a posse, mostrando ser uma frenesi mais racional na qual está, controlando ratos que estão devotos a ela.<br> 
 
 - Ratos: Um pequeno rato mutante, cujo o único objetivo e seguir as ordens de sua rainha.<br>
+
+**Personagem**<br>
+
 ![Ratinho concepct](https://github.com/GuilhermeM777/Animalia/assets/127852225/81128ce2-a76d-4c38-9698-e86f2fe2f46c)<br>
-**Características Físicas:**
+**Características Físicas:** Um pequeno rato comparado a sua rainha, no entanto, ele possui olhos vermelhos que simbolizam a raiva causada pela mutação. Sua pele tem um tom de roxo escuro, simbolizando uma mudança causada também pela mutação (Já que no projeto resolvemos ligar a cor roxa a cor principal da mutação, que e uma cor utilizada para representar "vírus" também em algumas outras obras). Suas patas mãos possuem uma cor com tons marrom, representando a sujeira e sua cauda também tem uma cor perto do marrom, pelo mesmo motivo. No geral o rato segue quase a mesma sequencia de cores de sua rainha.
 
+**Comportamento:** A mente de todos os ratos foram tomadas pela mente da rainha, eles só existem para obedecer a suas ordens, não possuindo uma mente própria. Entretanto, eles são naturalmente raivosos.
 
-**Comportamento:**
+- Enxame de ratos: Um grande aglomerado de ratos que buscam ajudar em tudo que puder a rainha. Além de quererem unicamente destruir os alvos em seu caminho.<br>
 
-- Enxame de ratos: Um grande aglomerado de ratos que buscam ajudar em tudo que puder a rainha. Além de quererem unicamente destruir os alvos em seu caminho.
-![Enxame de ratos concept](https://github.com/GuilhermeM777/Animalia/assets/127852225/041124ba-598a-49e2-84e2-87db93d0653f)
+**Personagem**<br>
+![Enxame de ratos concept](https://github.com/GuilhermeM777/Animalia/assets/127852225/041124ba-598a-49e2-84e2-87db93d0653f)<br>
 
+**Características físicas:** Vários ratos acumulados num grande enxame, sendo possível somente discernir seus olhos vermelhos raivosos e o brilho roxeado de suas orelhas perdidas no enxame.
 
-**Características físicas:**
-**Comportamento:**
+**Comportamento:** Suas mentes pertencem unicamente a rainha, e todos são naturalmente raivosos, porém por estarem praticamente conectados no enxame, todos eles possuem as mentes conectadas. Como suas mentes estão sob o comando da rainha, eles não conseguem ter pensamentos próprio. 
 
 ***
 
@@ -120,7 +126,7 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Comportamento:** Quero Quero rápido e letal, agora com uma vontade incontrolável de perfurar tudo que apareça em seu caminho, não se prende a ações complexas, apenas focando em atacar ate furar tudo que puder. 
 
-**Características Físicas:** Bico de Ferro é um quero quero ágil e contendo velocidade anormal, seu bico se destaca do resto de todos os outros quero-quero, sendo seu bico tendo uma cor mais metalica, e suas asas parecem ser maiores, porém o resto de seu corpo não se difere muito dos outros, tendo a cara em um castanho claro com manchas pretas no mesmo, o resto do corpo menos a barriga que é totalmente preta tem a mesma coloração de castanho claro.
+**Características Físicas:** Bico de Ferro é um quero quero ágil e contendo velocidade anormal, seu bico se destaca do resto de todos os outros quero-quero, sendo seu bico tendo uma cor mais metálica, e suas asas parecem ser maiores, porém o resto de seu corpo não se difere muito dos outros, tendo a cara em um castanho claro com manchas pretas no mesmo, o resto do corpo menos a barriga que é totalmente preta tem a mesma coloração de castanho claro.
 
 ***
 - Enxame (Lontras/Fase 4): Sendo um Enxame de Lontras, que destroem tudo que passam, da para se perceber vendo de longe do SESC o quanto está destruído, todos parecem ser apenas um de tão sincronizado estão em sua movimentação e mordidas.
