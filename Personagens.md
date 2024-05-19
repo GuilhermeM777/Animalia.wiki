@@ -17,7 +17,13 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 ***
 
-- Arandu (Velho Sábio): Vô do protagonista, uma onça parda de valores e ética, provem um local seguro e bem administrado no Parque do Juquery, exalando sabedoria de sua aparência e falas, trás para os outros uma sensação boa de se ter, sendo alguém que você queira ao seu lado.
+- Arandu (Velho Sábio): Vô do protagonista, uma onça parda de valores e ética, provem um local seguro e bem administrado no Parque do Juquery, exalando sabedoria de sua aparência e falas, trás para os outros uma sensação boa de se ter, sendo alguém que você queira ao seu lado.<br>
+
+**Personagem**<br>
+![Arandu Conceito](https://github.com/GuilhermeM777/Animalia/assets/127852225/e3732410-5379-4b8b-9b32-a5257f523a6c)<br>
+
+
+
 
 **Comportamento:** Em seus diálogos e ação da pra ver que é alguém que nasceu para liderança e consegue ter incrível lábia para convencer os que estão ao seu a redor,  tendo um grande espírito de proteção para cuidar do seu povo.
 
