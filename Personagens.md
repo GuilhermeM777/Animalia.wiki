@@ -142,5 +142,12 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 ***
 - Rei dos Ratos (Fase 5): Um grande aglomerado de ratos que não foram salvos por Suçu, sido ignorados pela mesma volta em uma grande revolta, sendo mais complexo pela quantidade que possui deles atacando ao mesmo tempo, imparáveis, não terão pena de varrer tudo por sua frente.
 
-**Comportamento:** Diferentemente da Rainha dos Ratos que comandavam ratos menores, agora eles se juntaram para poder acabar com o inimigo único que é a Suçu, com grande força e agilidade podem ser difíceis de se lidar, com comportamento pior que animais irracionais só pensam em matar a Suçu.
+**Comportamento:** Diferentemente da Rainha dos Ratos que comandavam ratos menores, agora eles se juntaram para poder acabar com o inimigo único que é a Suçu, com grande agilidade podem ser difíceis de se lidar, com comportamento pior que animais irracionais só pensam em matar a Suçu.
+
+**Características Físicas:** O rei dos ratos é um rato menor do que a rainha, porém, por conta disso, possuí uma agilidade maior do que normal, utilizando de cores mais escuras para remeter algo mais sombrio e ate mesmo mais perigoso, como podemos ver nas tonalidades de roxo que tem nele e seu olho vermelho que vem a conotar mais perigo.
+
+**Personagem**
+
+![Rei dos Ratos (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/f4c999a6-afc9-4def-9796-b12222b678e0)
+
 ***
