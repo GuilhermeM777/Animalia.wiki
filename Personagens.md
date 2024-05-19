@@ -102,7 +102,7 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Personagem**<br>
 
-![Rainha dos ratos Concept](https://github.com/GuilhermeM777/Animalia/assets/127852225/7cc64846-bc10-4e78-8712-18c139813de1)<br>
+![Rainha dos ratos Concept](https://github.com/GuilhermeM777/Animalia/assets/127852225/6b9d830b-c240-4e49-afa0-c621ccbc1a82)<br>
 
 **Características físicas:** Uma grande ratazana, tendo o triplo do tamanho de uma ratazana normal. Ela tem grandes olhos vermelhos que exibem sua raiva e arrogância (Vermelho e a cor padrão para raiva), e a cor roxo escuro esta estampado em sua pele, e nas manchas da mutação no seu estômago, afinal de contas a cor roxa e a cor da nobreza e da mutação, e ela e uma rainha. Ela tem um olho extra embaixo do seu pescoço que possuem diversas veias vermelhas. Ela tem duas patas dianteiras, que são de uma cor de tom marrom (representando sujeira) e seus pés que ela usa para andar tem duas grandes garras afiadas. A sua coroa e uma coroa feita de terra, já que ratazanas são animais que naturalmente vivem em locais precários, não tendo condições para uma coroa de verdade.
 
@@ -112,7 +112,8 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Personagem**<br>
 
-![Ratinho concepct](https://github.com/GuilhermeM777/Animalia/assets/127852225/81128ce2-a76d-4c38-9698-e86f2fe2f46c)<br>
+![Ratinho concepct](https://github.com/GuilhermeM777/Animalia/assets/127852225/ed81fab8-df55-4bcf-b541-3776e38fc823)<br>
+
 **Características Físicas:** Um pequeno rato comparado a sua rainha, no entanto, ele possui olhos vermelhos que simbolizam a raiva causada pela mutação. Sua pele tem um tom de roxo escuro, simbolizando uma mudança causada também pela mutação (Já que no projeto resolvemos ligar a cor roxa a cor principal da mutação, que e uma cor utilizada para representar "vírus" também em algumas outras obras). Suas patas mãos possuem uma cor com tons marrom, representando a sujeira e sua cauda também tem uma cor perto do marrom, pelo mesmo motivo. No geral o rato segue quase a mesma sequencia de cores de sua rainha.
 
 **Comportamento:** A mente de todos os ratos foram tomadas pela mente da rainha, eles só existem para obedecer a suas ordens, não possuindo uma mente própria. Entretanto, eles são naturalmente raivosos.
@@ -120,7 +121,7 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 - Enxame de ratos: Um grande aglomerado de ratos que buscam ajudar em tudo que puder a rainha. Além de quererem unicamente destruir os alvos em seu caminho.<br>
 
 **Personagem**<br>
-![Enxame de ratos concept](https://github.com/GuilhermeM777/Animalia/assets/127852225/041124ba-598a-49e2-84e2-87db93d0653f)<br>
+![Enxame de ratos concept](https://github.com/GuilhermeM777/Animalia/assets/127852225/9b62ce4e-c35b-46f2-ac83-03f32380e47d)<br>
 
 **Características físicas:** Vários ratos acumulados num grande enxame, sendo possível somente discernir seus olhos vermelhos raivosos e o brilho roxeado de suas orelhas perdidas no enxame.
 
