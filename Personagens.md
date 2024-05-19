@@ -19,24 +19,12 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 - Arandu (Velho Sábio): Vô do protagonista, uma onça parda de valores e ética, provem um local seguro e bem administrado no Parque do Juquery, exalando sabedoria de sua aparência e falas, trás para os outros uma sensação boa de se ter, sendo alguém que você queira ao seu lado.<br>
 
-**Personagem**<br>
-![Arandu Conceito](https://github.com/GuilhermeM777/Animalia/assets/127852225/e3732410-5379-4b8b-9b32-a5257f523a6c)<br>
-
-
-
-
 **Comportamento:** Em seus diálogos e ação da pra ver que é alguém que nasceu para liderança e consegue ter incrível lábia para convencer os que estão ao seu a redor,  tendo um grande espírito de proteção para cuidar do seu povo.
 
 **Características Físicas:** Arandu é uma orça-parda já de tamanha idade, possuindo sua pelagem em marrom avermelhado mais claro, porém, aparenta ser bem menor que a Suçu possuindo 1,52 de altura e se apoia em uma bengala para poder se manter de pé, a sua barriga aparenta ser um cinza bem mais claro assim como seus flancos por conta da sua idade, usa uma grande capa de folhas verdes escuras para representar uma pessoa com um crescimento maior além de demonstrar uma calmaria pelo seus tons escuros.Alèm disso ele tem uma longa barba grisalha, que demonstra sua idade e sabedoria, já para sua cor de pelo, ela vem a tentar transmitir a mesma coisa que Suçu, trazendo uma visão de alguém que vai garantir segurança aos seus entes queridos a volta.
 
-**Cores**
-- Cor Primaria: #ffd9b5 (RGB: rgba (255, 217, 181, 255))
-
-- Cor Barriga: #d1cbad (RGB: rgba(209, 203, 173, 255))
-
-- Cor Flanco: #957655 (RGB: rgba(149, 118, 85, 255))
-
-- Capa de Folhas: #3e5c0c (RGB: rgba(62, 92, 12, 255))
+**Personagem**<br>
+![Arandu Conceito](https://github.com/GuilhermeM777/Animalia/assets/127852225/e3732410-5379-4b8b-9b32-a5257f523a6c)<br>
 
 ***
 
@@ -143,6 +131,14 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 - Enxame (Lontras/Fase 4): Sendo um Enxame de Lontras, que destroem tudo que passam, da para se perceber vendo de longe do SESC o quanto está destruído, todos parecem ser apenas um de tão sincronizado estão em sua movimentação e mordidas.
 
 **Comportamento:** Famintas e ferozes, seus dentes afiados cortam e mastigam qualquer coisa que impeça sua movimentação, irracionais e bestiais, são previsíveis, com o único objeto de comer.
+
+**Característica Física:** Pequena porém mortais e em grandes quantidades, possui pelos escuros de coloração marrom com varias variações, por conta da vida real, porém, as manchas roxas vem a causar uma estranheza para quem olhar, por conta da infecção que ela as possui.
+
+**Personagem**
+
+
+![Lontra (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/efc20687-a945-48bf-9417-596fc8a5a94e)
+
 ***
 - Rei dos Ratos (Fase 5): Um grande aglomerado de ratos que não foram salvos por Suçu, sido ignorados pela mesma volta em uma grande revolta, sendo mais complexo pela quantidade que possui deles atacando ao mesmo tempo, imparáveis, não terão pena de varrer tudo por sua frente.
 
