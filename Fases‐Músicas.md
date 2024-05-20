@@ -61,8 +61,13 @@ As cores utilizar as cores que vemos em um parque o verde da grama e das folhas 
 ### Paleta de cores:
 <br>
 Galhos das arvores, terra #A33C17
+<br>
 Grama e folhas das arvores #41801B
+<br>
 Terra mais  profunda, Tronco das arvores #7E2809
+<br>
 Nuvens #FBFBFB
+<br>
 Céu cena1 #07022A
+<br>
 Céu cena2 #00BCFF
