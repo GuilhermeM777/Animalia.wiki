@@ -131,7 +131,8 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Personagem**
 
-![Bico de Ferro (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/26f4d85c-372b-4a22-be12-914e7a5dfc41)
+
+![bico](https://github.com/GuilhermeM777/Animalia/assets/127865701/95b9c692-5e78-43ed-bcdb-3d511da1f1d4)
 
 ***
 - Enxame (Lontras/Fase 4): Sendo um Enxame de Lontras, que destroem tudo que passam, da para se perceber vendo de longe do SESC o quanto está destruído, todos parecem ser apenas um de tão sincronizado estão em sua movimentação e mordidas.
@@ -143,7 +144,8 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 **Personagem**
 
 
-![Lontra (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/efc20687-a945-48bf-9417-596fc8a5a94e)
+![lontra](https://github.com/GuilhermeM777/Animalia/assets/127865701/856cf5c8-cdb9-458b-91c6-a751f5b5ae0f)
+
 
 ***
 - Rei dos Ratos (Fase 5): Um grande aglomerado de ratos que não foram salvos por Suçu, sido ignorados pela mesma volta em uma grande revolta, sendo mais complexo pela quantidade que possui deles atacando ao mesmo tempo, imparáveis, não terão pena de varrer tudo por sua frente.
