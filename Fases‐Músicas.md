@@ -36,6 +36,9 @@ Mantendo a mesma escolha na Etapa 1, mas agora com o objetivo diferente, ao fund
 ## Fase 3:Pacaembu
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A música utilizada aqui será a **Não te esqueço Pacaembu** por Dani Turcheto. Pois além dela ter o nome do local onde se passa a fase, a letra cita saudades de alguém que partiu do seu lar amado, algo abordado na historia de Suçu precisando trazer seus amigos de volta ao lar. 
 
+![New Piskel (2)](https://github.com/GuilhermeM777/Animalia/assets/129300311/15729ec1-3989-4532-abfe-c6b1ef987d53)
+
+A fase foi constituída por tons escuros para dar tensão. Fase ainda em planejamento mas o objetivo é fazer algumas formas do personagem utilizar o Pacaembu para se movimentar enquanto enfrenta o Boss "Bico de ferro". 
 
 ## Fase 4:Sesc Pompeia
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Fase 04<br>
@@ -48,3 +51,18 @@ A escolha visual foi baseada no Sesc Pompeia, tanto as casas o prédio e a palet
 
 ## Fase 5:Parque Juquery
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Finalizando então com **Asas da vingança** tocada originalmente por Ratos do Porão, uma banda formada na expansão do movimento punk paulista, então tem que estar aqui por conta dessa sua ligação importante com a cultura punk paulista. **Asas da Vingança** fala de guerra e terras devastadas, e o final de nosso jogo vai mostrar o reflexo da sociedade e de seus tratos aos animais, sendo uma boa forma de fazer essa conexão entre a musica e a fase.
+
+![Fase 05 (3)](https://github.com/GuilhermeM777/Animalia/assets/129300311/83e5b52c-7ba3-4e93-b8e1-c9ab1c1b8dba)
+
+
+
+As cores utilizar as cores que vemos em um parque o verde da grama e das folhas das arvores. Diferentes tons de marrom para representar a terra que escurece com a profundidade e a umidade. Um céu azul escuro durante o confronto e azul claro quando o nível é concluído. As partes claras das arvores são onde o personagem consegue usar como plataforma para o combate durante o nível.
+
+### Paleta de cores:
+<br>
+Galhos das arvores, terra #A33C17
+Grama e folhas das arvores #41801B
+Terra mais  profunda, Tronco das arvores #7E2809
+Nuvens #FBFBFB
+Céu cena1 #07022A
+Céu cena2 #00BCFF
