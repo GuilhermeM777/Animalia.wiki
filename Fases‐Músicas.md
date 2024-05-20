@@ -58,16 +58,3 @@ A escolha visual foi baseada no Sesc Pompeia, tanto as casas o prédio e a palet
 
 As cores utilizar as cores que vemos em um parque o verde da grama e das folhas das arvores. Diferentes tons de marrom para representar a terra que escurece com a profundidade e a umidade. Um céu azul escuro durante o confronto e azul claro quando o nível é concluído. As partes claras das arvores são onde o personagem consegue usar como plataforma para o combate durante o nível.
 
-### Paleta de cores:
-<br>
-Galhos das arvores, terra #A33C17
-<br>
-Grama e folhas das arvores #41801B
-<br>
-Terra mais  profunda, Tronco das arvores #7E2809
-<br>
-Nuvens #FBFBFB
-<br>
-Céu cena1 #07022A
-<br>
-Céu cena2 #00BCFF
