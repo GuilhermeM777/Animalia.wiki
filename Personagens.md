@@ -47,10 +47,10 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Característica Física:** Com suas cores escuras vem a trazer um ar de algo bem relacionado a morte, e o destaque para o laranja amarelado seria mais por conta de ser urubu, mas pode vir a trazer a sensação de ambiguidade para o Zeca, que é complementada pelos tons de laranja, vindo com o equilíbrio e deixando agradável para os olhos.
 
-**Cores:**
-- Cabeça: #a69b94 (RGB: rgba(166, 155, 148, 225))
-- Corpo: #3a3b43 (RBG: rgba(58, 59, 67, 255))
-- Pata: #c68e5c (RGB: rgba(198, 142, 92, 255))
+**Personagem**
+
+![Zeca urubu](https://github.com/GuilhermeM777/Animalia/assets/127865701/c760d192-7fad-4e90-abe5-c82d701bfc50)
+
 
 ***
 
