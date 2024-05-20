@@ -37,7 +37,7 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Personagem**
 
-![Moises (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/fdbf18cc-c723-4d11-858b-069162e97ddb)
+![Moises imagem](https://github.com/GuilhermeM777/Animalia/assets/127865701/7cd1b8a5-aad2-4cb7-83ab-7e0d3d1c8b3c)
 
 
 ***
@@ -50,8 +50,7 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Personagem**
 
-![Zeca urubu](https://github.com/GuilhermeM777/Animalia/assets/127865701/c760d192-7fad-4e90-abe5-c82d701bfc50)
-
+![zeca urubu imagem](https://github.com/GuilhermeM777/Animalia/assets/127865701/311357ba-26d5-43fb-b441-79088e423d60)
 
 ***
 
@@ -63,7 +62,8 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Personagem**
 
-![Papudo (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/7fdba702-6633-48ad-908e-f3ce03a67aea)
+![papudo](https://github.com/GuilhermeM777/Animalia/assets/127865701/76a3a978-f7e4-48f8-9fd5-17946ef2d9d1)
+
 
 ***
 
