@@ -88,7 +88,7 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Personagem**
 
-![Joãozão (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/8fac7265-f08c-4df6-a9b6-87966f536790)
+![joao](https://github.com/GuilhermeM777/Animalia/assets/127865701/2b93cebf-d500-4a36-991b-0b4396eb37b8)
 
 ***
 ### O cemitério
