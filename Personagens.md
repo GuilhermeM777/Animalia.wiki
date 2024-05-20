@@ -70,8 +70,13 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Comportamento:** Joãozinho sendo o mais novo não consegue fazer nada além de pedir pela ajuda de Suçu para salvar seu irmão mais velho o que faz com que esteja completamente assustada, tremendo a cada frase por medo de não ter seu irmão novamente.
 
-**Características Físicas:** 
-***
+**Características Físicas:** Joãozinho é um João-de-barro, sua pelagem marrom é devida ele morar em uma cabana de barro para se proteger, sendo pequeno parece ser bem frágil e indefeso para passar a intenção de fraco, tendo asas pequenas, pernas finas, porte pequeno.
+
+**Personagem**
+
+![JoÃ£ozinho](https://github.com/GuilhermeM777/Animalia/assets/101134295/6e1e5001-b2cb-4abe-b4ec-fc97e14ddd47)
+
+
 
 ## Inimigos
 - Joãozão (João de Barro/Fase 1): Joãozão, é um joão de barro é um pássaro bem grande e largo, se mostrando ser resistente e forte, porém, não parece ter uma agilidade muito alta, com um semblante de raiva, como se algo estivesse o controlando, não parecendo ser ele mesmo, sem pensar, ataca qualquer coisa que sinta vontade de atacar. Atrás de Joãozão tem uma grande oca de barro que parece ser um abrigo onde ele pega os barros para atirar contra suçu.
