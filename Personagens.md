@@ -13,7 +13,8 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Personagem**
 
-![Suçu (Imagem)](https://github.com/GuilhermeM777/Animalia/assets/127865701/f89e916f-1acc-4baf-a570-ef5e06f0d6d9)
+![Suçu imagem](https://github.com/GuilhermeM777/Animalia/assets/127865701/1bf7dfc7-63ad-42ad-b349-bdb1c6a13df1)
+
 
 ***
 
