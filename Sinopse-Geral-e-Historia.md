@@ -8,5 +8,11 @@ O jogo a princípio terá 5 fases, com cada uma contendo inimigos e obstáculos 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Aqui vai ser demonstrando da melhor forma possível, toda linha cronológica do nosso jogo, tendo o respectivo: Inicio, Meio e Fim.
 ## Início
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quando iniciar o jogo, vai começar com uma tela de inicio, com o titulo do jogo e somente o botão:"Iniciar". Quando pressionado, irá começar  uma cutscene demonstrando Suçu tranquila na sua casa (Parque Juquery), até que ela recebe a noticia de Arandu que chama todo mundo da floresta e anuncia que há alguém contaminando os rios e infectando os animais de todo São Paulo, os transformando em criaturas terríveis. Todos ficam chocados, Arandu diz que precisa da ajuda de alguem corajoso e forte, e nesse momento Suçu se disponibiliza a ajudar e parte em direção a bexiga em busca de entender o que está acontecendo e salvar seus amigos.
-Após isso, o jogador será posto em faees distintas que tem o propósito de salvar os animais corrompidos por uma infecção que os fizeram ficar violentos,cada fase tem seu jeito de ultrapassar e inimigos diferentes que tem que ser derrotados e salvos por Suçu. Além de algumas delas possuirem aliados que servem como apoio e ajuda a jornada que está por vir.
-
+***
+## Meio
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Após isso, o jogador será posto em faees distintas que tem o propósito de salvar os animais corrompidos por uma infecção que os fizeram ficar violentos, sendo elas: Bixiga, Cemitério da Consolação, Pacaembu e Sesc Pompeia, tendo a informações de amigos seus que forsm visto nesses locais causando tumulto e terror a todos que frenquentam eles. O que coloca Suçu em uma posição de ter que salvá-los, para isso você como jogador precisa percorrer por todos esses locais ultrapassando obstáculos para enfim, derrotar seus colegas infectados para conseguir ajudar os mesmos.
+***
+## Final
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Chegando na reta final da jornada, Suçu precisará retornar ao seu lar, em sua ausência um outro amigo seu vinha a causar problemas para a aldeia, o que a fez voltar o mais depressa que podia para conseguir livrar seus entes queridos de todo o mal que seu colega Rei dos Ratos vinha a provocar em toda sua casa. Assim fazendo com que todos sejam curados após derrotados, trazendo de volta paz e prosperidade a todos os animais do Parque Juquery.
