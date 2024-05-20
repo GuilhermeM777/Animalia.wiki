@@ -131,8 +131,9 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Personagem**
 
+![bico_de_ferro](https://github.com/GuilhermeM777/Animalia/assets/127865701/fdccea10-8f69-4cf6-85c7-4747b46663b8)
 
-![bico](https://github.com/GuilhermeM777/Animalia/assets/127865701/95b9c692-5e78-43ed-bcdb-3d511da1f1d4)
+
 
 ***
 - Enxame (Lontras/Fase 4): Sendo um Enxame de Lontras, que destroem tudo que passam, da para se perceber vendo de longe do SESC o quanto está destruído, todos parecem ser apenas um de tão sincronizado estão em sua movimentação e mordidas.
@@ -143,8 +144,7 @@ Para os personagens, os separamos por Protagonista/Aliados e Inimigos, engloband
 
 **Personagem**
 
-
-![lontra](https://github.com/GuilhermeM777/Animalia/assets/127865701/856cf5c8-cdb9-458b-91c6-a751f5b5ae0f)
+![lontra (1)](https://github.com/GuilhermeM777/Animalia/assets/127865701/259cfaf6-63c0-4b6b-9625-30d30b1d85a4)
 
 
 ***
