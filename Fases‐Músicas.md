@@ -16,6 +16,10 @@ Mantendo a mesma escolha na Etapa 1, mas agora com o objetivo diferente, ao fund
 # Canção
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A canção escolhida aqui foi **Tiro ao Alvaro** criado por Adoniran Barbosa, alguém bem artístico nascido em Valinhos São Paulo, e fez obras famosas como "Trem das Onze". Além da ligação com o local que ele tem (Por ter nascido lá), a canção cita tiro ao alvo, um aspecto inserido nessa primeira fase, onde o João de Barro arremessa barro no alvo (Suçu) com o objetivo de derrubá-la.
 
+# Iluminação
+Aqui estarei anexando o arquivo que detalha como a iluminação está sendo utilizada na cena.
+[Iluminação - Unity.docx](https://github.com/GuilhermeM777/Animalia/files/15476784/Iluminacao.-.Unity.docx)
+
 ***
 
 ## Fase 2:Cemitério da Consolação
