@@ -16,7 +16,7 @@ Mantendo a mesma escolha na Etapa 1, mas agora com o objetivo diferente, ao fund
 # Canção
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A canção escolhida aqui foi **Tiro ao Alvaro** criado por Adoniran Barbosa, alguém bem artístico nascido em Valinhos São Paulo, e fez obras famosas como "Trem das Onze". Além da ligação com o local que ele tem (Por ter nascido lá), a canção cita tiro ao alvo, um aspecto inserido nessa primeira fase, onde o João de Barro arremessa barro no alvo (Suçu) com o objetivo de derrubá-la.
 
-# Iluminação
+### Iluminação
 Aqui estarei anexando o arquivo que detalha como a iluminação está sendo utilizada na cena.
 [Iluminação - Unity.docx](https://github.com/GuilhermeM777/Animalia/files/15476784/Iluminacao.-.Unity.docx)
 
@@ -37,12 +37,18 @@ Aqui estarei anexando o arquivo que detalha como a iluminação está sendo util
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Neste a composição selecionada foi **Ponteio No.30** composta por Guiomar Novaes, uma pianista brasileira que ficou bem conhecida no exterior. Ela nasceu em São João da Boa vista, que fica em São Paulo, já tendo uma ligação natural com a região metropolitana, além de ter sido importante para divulgação de Villa-Lobos no Exterior. Por ser uma pessoa do Brasil que foi importante no exterior e a composição ter tons bem melancólicos e tristes, combinando com o cemitério, pensamos que ficaria perfeito essa combinação.
+
+
+### Iluminação
+Clique na lâmpada ao lado para saber como a iluminação está sendo utilizada no cenário: [💡 ](https://docs.google.com/document/d/1IpwfLnDjX2z3to5YUhrRF379du0Gr0eo/edit?usp=sharing&ouid=113096220553143540087&rtpof=true&sd=true)
+
 ## Fase 3:Pacaembu
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A música utilizada aqui será a **Não te esqueço Pacaembu** por Dani Turcheto. Pois além dela ter o nome do local onde se passa a fase, a letra cita saudades de alguém que partiu do seu lar amado, algo abordado na historia de Suçu precisando trazer seus amigos de volta ao lar. 
 
 ![New Piskel (2)](https://github.com/GuilhermeM777/Animalia/assets/129300311/15729ec1-3989-4532-abfe-c6b1ef987d53)
 
 A fase foi constituída por tons escuros para dar tensão. Fase ainda em planejamento mas o objetivo é fazer algumas formas do personagem utilizar o Pacaembu para se movimentar enquanto enfrenta o Boss "Bico de ferro". 
+
 
 ## Fase 4:Sesc Pompeia
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Fase 04<br>
