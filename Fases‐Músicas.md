@@ -51,7 +51,7 @@ A fase foi constituída por tons escuros para dar tensão. Fase ainda em planeja
 
 
 ## Fase 4:Sesc Pompeia
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Fase 04<br>
+
 ![image](https://github.com/GuilhermeM777/Animalia/assets/101134295/bfb18a5a-9852-462e-858f-5c35c2161b9d)
 ![image](https://github.com/GuilhermeM777/Animalia/assets/101134295/5c688e18-8cf0-4d5b-921e-928875790236)
 ![image](https://github.com/GuilhermeM777/Animalia/assets/101134295/2a1aef2b-c7c9-4d7f-bfec-888cc76719ea)
