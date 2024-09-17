@@ -33,7 +33,7 @@ Aqui estarei anexando o arquivo que detalha como a iluminação está sendo util
  * Roxo: Usado de forma leviana para as arvores e para um dos túmulos. Usada na tonalidade escura, representa também o sentimento de calma.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As principais referencias que tivemos para fazer esse mapa foi obviamente o cemitério da consolação, onde foi recriado alguns dos túmulos existentes no cemitério da consolação, além da construção da entrada ter sido feita com base na entrada do original (Alguns dos túmulos possuem os nomes de pessoas que foram enterradas lá).<br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A jogabilidade vai consistir principalmente em não cair nos buracos de espinhos ao invés de correr e matar inimigos, focando mais no "parkour". Os dois ratos do inicio serão inimigos normais e a estátua vai atacar o jogador da surpresa, porém não conseguirá se mexer. No meio da fase vão surgir plataformas que se mexem para a direita e a esquerda (Movidas por enxames de ratos), e isso vai acabar se tornando uma das mecânicas principais da fase, já que, no chefão final, ele vai estar em cima de uma dessas plataformas e o objetivo do jogador vai ser perseguir o chefe e o causar dano enquanto desvia de enxames de ratos que vai passar pelo chão e deixar ele inacessível por alguns segundos. No final, após derrotar o chefe, Suçu pode prosseguir para a próxima fase.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A jogabilidade vai consistir principalmente em não cair nos buracos de espinhos ao invés de correr e matar inimigos, focando mais no "parkour". Os dois ratos do inicio serão inimigos normais e a estátua vai atacar o jogador da surpresa, porém não conseguirá se mexer. No meio da fase vão surgir plataformas que se mexem para a direita e a esquerda (Movidas por enxames de ratos), e isso vai acabar se tornando uma das mecânicas principais da fase, já que, no chefão final, ele vai estar em cima de uma dessas plataformas e o objetivo do jogador vai ser perseguir o chefe, subir em sua plataforma, e causar dano ate o derrotar. 
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Neste a composição selecionada foi **Ponteio No.30** composta por Guiomar Novaes, uma pianista brasileira que ficou bem conhecida no exterior. Ela nasceu em São João da Boa vista, que fica em São Paulo, já tendo uma ligação natural com a região metropolitana, além de ter sido importante para divulgação de Villa-Lobos no Exterior. Por ser uma pessoa do Brasil que foi importante no exterior e a composição ter tons bem melancólicos e tristes, combinando com o cemitério, pensamos que ficaria perfeito essa combinação.
@@ -41,6 +41,50 @@ Aqui estarei anexando o arquivo que detalha como a iluminação está sendo util
 
 ### Iluminação
 Clique na lâmpada ao lado para saber como a iluminação está sendo utilizada no cenário: [💡 ](https://docs.google.com/document/d/1IpwfLnDjX2z3to5YUhrRF379du0Gr0eo/edit?usp=sharing&ouid=113096220553143540087&rtpof=true&sd=true)
+
+### Programação e Desenvolvimento
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As principais mecânicas da fase desta fase são: As plataformas e ratos que se movem; Sistema de dialogo e o sistema de dano e vida.<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Primeiramente as plataformas de movimentação, o código para faze-las se movimentar foi feito baseado em variáveis de medição de tempo. Ou seja, as plataformas se moviam para um lado e quando o Cronômetro chegava a um tempo especifico, uma variável booleana se ativava/desativa e invertia o movimento das plataformas, zerando o cronômetro. Isso se mantém em ciclo durante a fase, fazendo assim o movimento das plataformas. O mesmo código e usado em todas plataformas (Inclusive a plataforma da rainha), com a única mudança sendo a velocidade e o tempo necessário para zerar o cronometro.
+
+    public class PlataformaMov : MonoBehaviour
+    {
+      public bool InverterP;
+      public bool Contador;
+      public float Cronometro = 0; 
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        InverterP = false;
+        Contador = true;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+       if(Contador == true)
+        {
+            Cronometro += 1 * Time.deltaTime;
+
+        }
+        if (Cronometro > 3)
+        {
+            InverterP = !InverterP;
+            Cronometro = 0;
+        }
+        if (InverterP == false)
+        {
+            transform.Translate(0.009f, 0f, 0f);
+
+        }
+        else
+        {
+            transform.Translate(-0.009f, 0f, 0f);
+        }
+      }
+    }
+
 
 ## Fase 3:Pacaembu
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A música utilizada aqui será a **Não te esqueço Pacaembu** por Dani Turcheto. Pois além dela ter o nome do local onde se passa a fase, a letra cita saudades de alguém que partiu do seu lar amado, algo abordado na historia de Suçu precisando trazer seus amigos de volta ao lar. 
