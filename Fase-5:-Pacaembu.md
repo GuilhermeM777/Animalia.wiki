@@ -114,6 +114,10 @@ Esse sistema é simples e pode ser expandido para incluir animações de morte, 
 O script permite mudar para a cena "Fase 3" quando o método Fase1() é chamado e encerra o aplicativo quando Sair() é chamado.
 Para usar esses métodos, geralmente você os vincula a botões na interface do usuário do jogo, permitindo ao jogador navegar entre diferentes partes do jogo ou sair.
 
+***
+
+### Considerações
+Eu membro Guilherme Matos, entendo que nosso projeto não está de extrema excelência, mas eu havia terminado a parte que foi me determinada a meses atrás, e a parte da programação foi deixada para ser feita 2 semanas antes da entrega do projeto, se tivessem começado antes, daria para fazer algo mais apresentável e melhor, não vejo sendo minha culpa a entrega do trabalho estar desse jeito, pois estava cuidando do aplicativo também, a grande maior parte dele. Então vejo que minha dupla não exerceu bem seu trabalho a não ser por causa do prazo.
 
 
 
