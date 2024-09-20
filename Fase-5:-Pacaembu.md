@@ -2,6 +2,7 @@ Fase feita por
 - Vincenzo Monaco
 - Guilherme Matos de Oliveira 
 
+
 # Sobre a Fase
 Pacaembu está sendo a algum tempo por uma grande ave que anda perturbando todos que estão querendo apenas passear ou assistir a um jogo, aterrorizando qualquer um que ouse pisar no lugar que agora é seu ninho. Suçu precisa salvar o Bico de Ferro (Como ficou apelidado após tais ataques).
 
@@ -115,6 +116,9 @@ O script permite mudar para a cena "Fase 3" quando o método Fase1() é chamado 
 Para usar esses métodos, geralmente você os vincula a botões na interface do usuário do jogo, permitindo ao jogador navegar entre diferentes partes do jogo ou sair.
 
 ***
+
+# Vídeo Demonstração
+https://drive.google.com/file/d/1hE_F-9mPQQjWv3tHdUT2S5Uo-bcVrObn/view?usp=sharing
 
 ### Considerações
 Eu membro Guilherme Matos, entendo que nosso projeto não está de extrema excelência, mas eu havia terminado a parte que foi me determinada a meses atrás, e a parte da programação foi deixada para ser feita 2 semanas antes da entrega do projeto, se tivessem começado antes, daria para fazer algo mais apresentável e melhor, não vejo sendo minha culpa a entrega do trabalho estar desse jeito, pois estava cuidando do aplicativo também, a grande maior parte dele. Então vejo que minha dupla não exerceu bem seu trabalho a não ser por causa do prazo.
