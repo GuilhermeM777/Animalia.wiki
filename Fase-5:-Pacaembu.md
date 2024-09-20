@@ -118,7 +118,7 @@ Para usar esses métodos, geralmente você os vincula a botões na interface do 
 ***
 
 # Vídeo Demonstração
-https://drive.google.com/file/d/1hE_F-9mPQQjWv3tHdUT2S5Uo-bcVrObn/view?usp=sharing
+https://drive.google.com/file/d/1hnAtFO1ztFTq15kdGLZRC3ktBt2vk9gd/view?usp=sharing
 
 ### Considerações
 Eu membro Guilherme Matos, entendo que nosso projeto não está de extrema excelência, mas eu havia terminado a parte que foi me determinada a meses atrás, e a parte da programação foi deixada para ser feita 2 semanas antes da entrega do projeto, se tivessem começado antes, daria para fazer algo mais apresentável e melhor, não vejo sendo minha culpa a entrega do trabalho estar desse jeito, pois estava cuidando do aplicativo também, a grande maior parte dele. Então vejo que minha dupla não exerceu bem seu trabalho a não ser por causa do prazo.
