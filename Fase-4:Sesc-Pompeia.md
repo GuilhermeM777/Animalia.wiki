@@ -105,8 +105,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O mesmo código e utilizado para o final da segunda parte da fase, ao final (Na porta do final). Só que ao invés de ter o numero "1" no .LoadScene, tem o número "0" (Número que leva para a primeira parte da fase), representando o jogador finalizando esta fase e voltando ao inicio. Esse código também e utilizado para o enxame de lontras, que quando Suçu os toca, volta para a primeira parte da fase, representando uma derrota.
 
-# Vídeo da jogatina
-https://drive.google.com/file/d/1kG500ZKuhZjXApg_iR8jlAq6IuhDQXLf/view?usp=drive_link
+# Vídeo 
+https://drive.google.com/file/d/1xSr__Pf-GSFeMahsrMzqwLmE6-ooxGPM/view?usp=drivesdk
 
 # Link dessa fase (Compactado)
 https://drive.google.com/file/d/1O1TNxJGd2ixXjUbZ_39g6eZ4JOcH9u3B/view?usp=drive_link
